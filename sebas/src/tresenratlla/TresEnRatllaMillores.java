@@ -30,7 +30,7 @@ public class TresEnRatllaMillores{
             demanarNoms(input);
 
             int format = demanarFormat(input);
-            victoriesNecessaries = format / 2 + 1;   // 1 -> 1, 3 -> 2, 5 -> 3
+            victoriesNecessaries = format / 2 + 1; 
             victoriesA = 0;
             victoriesB = 0;
 
